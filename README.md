@@ -70,6 +70,10 @@ docs/                README 이미지
 
 패널 대응 기능이 어색하면 `hooks/register.tsx`의 `<Shader module="./party-follow.ts">`를 `./party-burst.ts`로 바꾸세요. 클릭 파티클만 있는 안정 버전이 됩니다.
 
+## 라이선스
+
+[MIT License](LICENSE)
+
 ## 면책
 
 이 프로젝트는 팬이 만든 비공식 테마이며 Anthropic과 관련이 없고, Anthropic이 보증하지 않습니다. Claude는 Anthropic의 상표입니다.
