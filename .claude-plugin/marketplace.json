@@ -1,0 +1,11 @@
+{
+  "name": "christmas-party-theme",
+  "owner": { "name": "imsangjun" },
+  "plugins": [
+    {
+      "name": "christmas-party-high-resolution",
+      "source": "./",
+      "description": "Cozy pixel-art Christmas party theme for the Claude desktop app."
+    }
+  ]
+}
