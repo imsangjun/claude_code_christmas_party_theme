@@ -43,6 +43,17 @@ claude plugin install christmas-party-high-resolution --marketplace imsangjun/cl
 **데스크톱 앱에서** (`/plugin` 명령이 동작하지 않는 경우):
 입력창 옆 **+** → **Plugins** → **Add marketplace**에 `imsangjun/claude_code_christmas_party_theme` 입력 → **Add plugin**
 
+## 업데이트
+
+이미 설치했다면 셸에서 아래 두 줄을 실행한 뒤 Claude Code(또는 데스크톱 앱 세션)를 다시 시작하세요.
+
+```
+claude plugin marketplace update christmas-party-theme
+claude plugin update christmas-party-high-resolution@christmas-party-theme
+```
+
+첫 줄은 이 저장소의 최신 내용을 받아 오고, 둘째 줄은 설치된 테마를 새 버전으로 올립니다. 터미널의 Claude Code 안에서는 `/plugin`을 입력해 같은 작업을 할 수 있습니다.
+
 ## 참고 사항
 
 - 테마는 **Claude 데스크톱 앱과 모바일 앱**에서만 그려집니다. 터미널과 VS Code에는 표시되지 않습니다.
